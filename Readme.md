@@ -1,15 +1,10 @@
-# 📩 Email Spam Detection (Real-Time ML App)
+# 📩 Email Spam Detection 
 
 An AI-based web application that detects whether a message is **Spam** or **Not Spam** using Machine Learning and Natural Language Processing (NLP).
-
----
-
 ## 🚀 Project Description
 
 This project is built using a **dataset (spam.csv)** to train a machine learning model.  
 Once trained, the system can classify **new user messages in real-time** through an interactive web interface.
-
----
 
 ## 🎯 Key Features
 
@@ -18,8 +13,6 @@ Once trained, the system can classify **new user messages in real-time** through
 - ✅ Simple and interactive UI using Streamlit
 - ✅ Displays model accuracy
 - ✅ Fast and lightweight ML model
-
----
 
 ## ⚙️ How It Works
 
@@ -35,25 +28,17 @@ Once trained, the system can classify **new user messages in real-time** through
   - **Spam**
   - **Not Spam**
 
----
-
 ## 🛠️ Tech Stack
-
 - **Python**
 - **Pandas**
 - **Scikit-learn**
 - **Streamlit**
-
----
 
 ## 📂 Project Structure
 EmailSpamDetection/
 │── spam.py # Main Streamlit application
 │── spam.csv # Dataset used for training
 │── README.md # Project documentation
-
----
-
 ## ▶️ How to Run the Project
 
 ### 1️⃣ Install Required Libraries
