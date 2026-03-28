@@ -9,8 +9,8 @@ st.title("📩 Email Spam Detection")
 st.write("Enter a message below to check if it's Spam or Not Spam.")
 
 # Load dataset
-data = pd.read_csv(r"C:\Users\jyoti\OneDrive\Desktop\EmailSpamDetection\spam.csv", encoding='latin-1')
-
+#data = pd.read_csv(r"C:\Users\jyoti\OneDrive\Desktop\EmailSpamDetection\spam.csv", encoding='latin-1')
+data = pd.read_csv("spam.csv", encoding='latin-1')
 # Check and rename columns if needed
 if 'v1' in data.columns and 'v2' in data.columns:
     data.rename(columns={'v1': 'Category', 'v2': 'Message'}, inplace=True)
